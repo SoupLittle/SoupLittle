@@ -360,7 +360,7 @@
       font-size="14"
       font-weight="bold"
       fill="#5d4935"
-    >73.9%</text>
+    >74.3%</text>
 
     <!-- Empty / background part of bar -->
     <rect
@@ -376,7 +376,7 @@
     <rect
       x="92"
       y="425"
-      width="531.9"
+      width="534.9"
       height="14"
       rx="7"
       fill="#d5a83c"
@@ -415,7 +415,7 @@
       font-size="14"
       font-weight="bold"
       fill="#5d4935"
-    >14.3%</text>
+    >14.1%</text>
 
     <!-- Empty / background part of bar -->
     <rect
@@ -431,7 +431,7 @@
     <rect
       x="92"
       y="489"
-      width="103.3"
+      width="101.6"
       height="14"
       rx="7"
       fill="#c66a43"
@@ -470,7 +470,7 @@
       font-size="14"
       font-weight="bold"
       fill="#5d4935"
-    >11.0%</text>
+    >10.8%</text>
 
     <!-- Empty / background part of bar -->
     <rect
@@ -486,7 +486,7 @@
     <rect
       x="92"
       y="553"
-      width="79.2"
+      width="78.0"
       height="14"
       rx="7"
       fill="#b9633d"

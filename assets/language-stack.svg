@@ -360,7 +360,7 @@
       font-size="14"
       font-weight="bold"
       fill="#5d4935"
-    >74.3%</text>
+    >74.4%</text>
 
     <!-- Empty / background part of bar -->
     <rect
@@ -376,7 +376,7 @@
     <rect
       x="92"
       y="425"
-      width="534.9"
+      width="535.5"
       height="14"
       rx="7"
       fill="#d5a83c"
@@ -431,7 +431,7 @@
     <rect
       x="92"
       y="489"
-      width="101.6"
+      width="101.3"
       height="14"
       rx="7"
       fill="#c66a43"
@@ -486,7 +486,7 @@
     <rect
       x="92"
       y="553"
-      width="78.0"
+      width="77.7"
       height="14"
       rx="7"
       fill="#b9633d"
